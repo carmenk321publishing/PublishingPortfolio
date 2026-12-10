@@ -102,32 +102,73 @@
   </div>
 
   <div class="project-panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
-    <span class="tag">Walkthrough &middot; Articulate Storyline</span>
-    <h3>Virtual Tour</h3>
+    <span class="tag">Virtual Tour &middot; Articulate Storyline</span>
+    <h3>Golden Bluff Wildlife Preserve Tour</h3>
     <h4 class="subheading">The Problem</h4>
-    <p class="summary">Project description coming soon.</p>
+    <p class="summary">
+      Visitors exploring a wildlife preserve online need more than a slideshow of animal facts. This self-paced
+      virtual tour, guided by an AI-generated park ranger named Eileen, lets learners personalize the visit, choose
+      which habitats to explore, and check what they learned along the way. The tour covers lions, elephants,
+      primates, and zebras in about five minutes.
+    </p>
+    <h4 class="subheading">Design Approach</h4>
+    <ul>
+      <li><strong>AI-generated media:</strong> AI video and AI voice narration bring the ranger guide and each habitat to life.</li>
+      <li><strong>Accessibility:</strong> Closed captions on narration and video, with the accessible Storyline player and its built-in media controls.</li>
+      <li><strong>Personalization:</strong> Learners enter their name, which is stored in a variable and used to greet them throughout the tour.</li>
+      <li><strong>Learner-directed navigation:</strong> A home hub with triggers lets learners customize the tour, jump to any habitat, and return home at any point.</li>
+      <li><strong>Button states:</strong> Hover, selected, and visited states change color so learners can see where they are and where they have already been.</li>
+      <li><strong>Layers and animation:</strong> Slide layers reveal extra content on demand, and entrance animations start each scene.</li>
+      <li><strong>Gamification:</strong> Clickable hotspots, a multiple-choice check, and a drag-and-drop matching activity turn fun facts into interactive challenges.</li>
+    </ul>
     <h4 class="subheading">Tools Used</h4>
     <div class="skills-showcased">
       <span class="skill-tag">Articulate Storyline</span>
+      <span class="skill-tag">AI Video</span>
+      <span class="skill-tag">AI Voice Narration</span>
+      <span class="skill-tag">Closed Captions</span>
+      <span class="skill-tag">Triggers and Variables</span>
+      <span class="skill-tag">Layers and States</span>
+      <span class="skill-tag">Hotspots</span>
+      <span class="skill-tag">Drag and Drop</span>
     </div>
     <div class="download-band">
-      <p class="file-specs">Articulate Storyline &middot; Interactive</p>
-      <span class="pdf-button is-pending" aria-disabled="true">Link coming soon</span>
+      <p class="file-specs">Articulate Storyline &middot; Interactive &middot; 26 slides &middot; About 5 minutes</p>
+      <a class="pdf-button" href="storyline/wildlife-preserve-tour/story.html" target="_blank" rel="noopener">Launch the Virtual Tour</a>
     </div>
   </div>
 
   <div class="project-panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" hidden>
     <span class="tag">Software Simulation &middot; Articulate Storyline</span>
-    <h3>Software Simulation</h3>
+    <h3>Changing the Navigation Layout in Rise</h3>
     <h4 class="subheading">The Problem</h4>
-    <p class="summary">Project description coming soon.</p>
+    <p class="summary">
+      Software tutorials often stop at a single screen recording, which shows a task but does not let the learner
+      practice it. This simulation takes one short task, changing the navigation layout of a course in Articulate Rise,
+      and presents it in four modes that move the learner from watching to doing to proving they can do it alone.
+    </p>
+    <h4 class="subheading">Design Approach</h4>
+    <ul>
+      <li><strong>Demo video:</strong> A full recording of the task from start to finish.</li>
+      <li><strong>Step by step:</strong> The same task broken into guided steps with on-screen callouts.</li>
+      <li><strong>Step by step, you try:</strong> A try mode where learners click through the real interface with hints if they miss a step.</li>
+      <li><strong>Step by step, test:</strong> A test mode that removes the guidance and scores the learner on completing the task.</li>
+      <li><strong>Home hub:</strong> A home page with triggers lets learners choose any of the four sections in whatever order suits them.</li>
+      <li><strong>Interaction design:</strong> Hotspots, feedback layers, and button states with hover and visited changes support each mode.</li>
+    </ul>
     <h4 class="subheading">Tools Used</h4>
     <div class="skills-showcased">
       <span class="skill-tag">Articulate Storyline</span>
+      <span class="skill-tag">Screen Recording</span>
+      <span class="skill-tag">View, Try, and Test Modes</span>
+      <span class="skill-tag">Triggers</span>
+      <span class="skill-tag">Hotspots</span>
+      <span class="skill-tag">Layers and States</span>
+      <span class="skill-tag">Articulate Rise</span>
     </div>
     <div class="download-band">
-      <p class="file-specs">Articulate Storyline &middot; Interactive</p>
-      <span class="pdf-button is-pending" aria-disabled="true">Link coming soon</span>
+      <p class="file-specs">Articulate Storyline &middot; Interactive &middot; 30 slides &middot; About 3 minutes</p>
+      <a class="pdf-button" href="storyline/changing-navigation-layout-rise/story.html" target="_blank" rel="noopener">Launch the Software Simulation</a>
     </div>
   </div>
 
@@ -186,6 +227,11 @@
         }
       });
     });
+    var hash = window.location.hash.replace('#', '');
+    if (hash) {
+      var deep = document.querySelector('.tab-button[data-target="' + hash + '"]');
+      if (deep) deep.click();
+    }
   });
 </script>
 
