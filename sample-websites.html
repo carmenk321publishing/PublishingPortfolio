@@ -3,9 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Sample Websites | Carmen Khoury</title>
+<title>Website Projects | Carmen Khoury</title>
 <link rel="stylesheet" href="styles.css?v=3" />
 <style>
+  .site-header { flex-wrap: wrap; gap: 10px 24px; }
+  .site-nav { flex-wrap: wrap; gap: 8px 22px; }
   .site-tabs { padding: 0; margin: 28px auto 22px; justify-content: center; max-width: none; }
   .site-tabs .tab-button:focus-visible { outline: 2px solid var(--accent-dark); outline-offset: 3px; }
   .site-panel[hidden] { display: none; }
@@ -36,16 +38,18 @@
 <body>
 
 <header class="site-header">
-  <div class="brand">Carmen Khoury &middot; Learning Materials</div>
+  <div class="brand"><a href="index.html">Carmen Khoury &middot; Learning Materials</a></div>
   <nav class="site-nav">
-    <a href="index.html">Publishing Samples</a>
-    <a href="sample-websites.html" class="active">Sample Websites</a>
+    <a href="index.html">Home</a>
+    <a href="instructional-design.html">Instructional Design Projects</a>
+    <a href="elt-publishing.html">ELT Publishing Projects</a>
+    <a href="sample-websites.html" class="active">Website Projects</a>
     <a href="about.html">About Me</a>
   </nav>
 </header>
 
 <div class="page-content">
-  <h1>Sample Websites</h1>
+  <h1>Website Projects</h1>
   <p>
     A collection of educational websites, worksheet hubs, and learning tools built to support instructors and
     learners. The concept, structure, and learning design of each one are mine, and I use AI to build the simple
