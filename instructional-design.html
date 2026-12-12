@@ -6,14 +6,26 @@
 <title>Instructional Design Projects | Carmen Khoury</title>
 <link rel="stylesheet" href="styles.css?v=3" />
 <style>
-  .site-header { flex-wrap: wrap; gap: 10px 24px; }
+  :root {
+    --bg-top: #eef7f0;
+    --bg-bottom: #dcefe1;
+    --card-hover-bg: #e0f1e5;
+    --accent: #3f8a5a;
+    --accent-dark: #1f4d33;
+    --text-main: #22392b;
+    --text-muted: #51685a;
+    --border: #c5e0cd;
+    --shadow: 0 6px 18px rgba(31, 77, 51, 0.08);
+    --shadow-hover: 0 14px 30px rgba(31, 77, 51, 0.18);
+  }
+  .site-header { flex-wrap: wrap; gap: 10px 24px; background: rgba(238, 247, 240, 0.85); }
   .site-nav { flex-wrap: wrap; gap: 8px 22px; }
   .project-panel .summary { font-size: 1rem; line-height: 1.6; }
   .download-band {
     margin: 28px -44px -36px;
     padding: 24px 44px 32px;
-    background: #fff4e8;
-    border-top: 2px solid #f6d9c4;
+    background: #eef7f0;
+    border-top: 2px solid #cfe6d7;
     border-radius: 0 0 var(--radius) var(--radius);
     text-align: center;
   }
@@ -42,13 +54,13 @@
     padding: 15px 26px;
     font-size: 1.05rem;
     box-sizing: border-box;
-    box-shadow: 0 2px 6px rgba(40, 60, 100, 0.18);
+    box-shadow: 0 2px 6px rgba(31, 77, 51, 0.18);
     transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease, color 0.15s ease;
   }
   .download-band.button-group .pdf-button:hover,
   .download-band.button-group .pdf-button:focus-visible {
     transform: translateY(-2px);
-    box-shadow: 0 5px 12px rgba(40, 60, 100, 0.25);
+    box-shadow: 0 5px 12px rgba(31, 77, 51, 0.25);
   }
   .download-band.button-group .pdf-button.secondary {
     background: #ffffff;
@@ -83,17 +95,12 @@
 </header>
 
 <section class="hero">
-  <h1>Learning experiences designed around what the learner needs to do.</h1>
+  <h1>Instructional Design Projects</h1>
   <p>
     A portfolio of eLearning builds created in Articulate Rise, Articulate Storyline, and Synthesia. Each project
     starts from a learner need and a measurable objective. Select a project below to open the finished example.
   </p>
 </section>
-
-<div class="section-heading">
-  <span class="eyebrow">Instructional Design Projects</span>
-  <h2>Seven instructional design examples</h2>
-</div>
 
 <div class="project-tabs" role="tablist" aria-label="Instructional design projects">
   <button class="tab-button active" role="tab" aria-selected="true" aria-controls="panel-1" id="tab-1" data-target="panel-1">One-Page Refresher | Rise</button>
