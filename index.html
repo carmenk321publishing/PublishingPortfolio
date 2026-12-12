@@ -6,6 +6,11 @@
 <title>Home | Carmen Khoury</title>
 <link rel="stylesheet" href="styles.css?v=3" />
 <style>
+  :root { --bg-top: #f4f1ec; --bg-bottom: #e4dfd6; --accent: #6b6254; --accent-dark: #3b352c; --text-main: #2f2a23; --text-muted: #5f574b; --border: #d6cfc3; --shadow: 0 6px 18px rgba(59, 53, 44, 0.08); --shadow-hover: 0 14px 30px rgba(59, 53, 44, 0.18); }
+  .home-card.t-green { --card-bg: #eef7f0; --accent: #3f8a5a; --accent-dark: #1f4d33; --text-muted: #51685a; --border: #c5e0cd; --shadow: 0 6px 18px rgba(31, 77, 51, 0.08); --shadow-hover: 0 14px 30px rgba(31, 77, 51, 0.18); }
+  .home-card.t-orange { --card-bg: #fff6ec; --accent: #c2610f; --accent-dark: #7a3d0a; --text-muted: #6b5240; --border: #f1d3b3; --shadow: 0 6px 18px rgba(122, 61, 10, 0.08); --shadow-hover: 0 14px 30px rgba(122, 61, 10, 0.18); }
+  .home-card.t-purple { --card-bg: #f5f0fb; --accent: #7a4bb5; --accent-dark: #3f2468; --text-muted: #5e5174; --border: #d9cbee; --shadow: 0 6px 18px rgba(63, 36, 104, 0.08); --shadow-hover: 0 14px 30px rgba(63, 36, 104, 0.18); }
+  .home-card .tag, .home-card .go { color: var(--accent-dark); }
   .site-header { flex-wrap: wrap; gap: 10px 24px; }
   .site-nav { flex-wrap: wrap; gap: 8px 22px; }
   .hero p.hero-cta { margin-top: 18px; text-align: center; font-weight: 700; font-size: 1.15rem; color: var(--accent); }
@@ -46,19 +51,19 @@
 </section>
 
 <div class="home-grid">
-  <a class="home-card" href="instructional-design.html">
+  <a class="home-card t-green" href="instructional-design.html">
     <span class="tag">eLearning</span>
     <h3>Instructional Design Projects</h3>
     <p>Articulate Rise and Storyline builds, a Synthesia video, and software simulations, each created for a defined learner need.</p>
     <span class="go">View projects &rarr;</span>
   </a>
-  <a class="home-card" href="elt-publishing.html">
+  <a class="home-card t-orange" href="elt-publishing.html">
     <span class="tag">Publishing</span>
     <h3>ELT Publishing Projects</h3>
     <p>Five original teaching and learning materials with student and teacher versions, from CEFR-leveled lessons to an editing sample.</p>
     <span class="go">View projects &rarr;</span>
   </a>
-  <a class="home-card" href="sample-websites.html">
+  <a class="home-card t-purple" href="sample-websites.html">
     <span class="tag">Interactive tools</span>
     <h3>Website Projects</h3>
     <p>Educational websites and learning tools, including an ADDIE simulation, a CLIL planner, and a decodable text checker.</p>
