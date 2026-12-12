@@ -6,20 +6,33 @@
 <title>Website Projects | Carmen Khoury</title>
 <link rel="stylesheet" href="styles.css?v=3" />
 <style>
-  .site-header { flex-wrap: wrap; gap: 10px 24px; }
+  :root {
+    --bg-top: #f5f0fb;
+    --bg-bottom: #e8def6;
+    --card-hover-bg: #eadff8;
+    --accent: #7a4bb5;
+    --accent-dark: #3f2468;
+    --text-main: #2e2442;
+    --text-muted: #5e5174;
+    --border: #d9cbee;
+    --shadow: 0 6px 18px rgba(63, 36, 104, 0.08);
+    --shadow-hover: 0 14px 30px rgba(63, 36, 104, 0.18);
+  }
+  .site-header { flex-wrap: wrap; gap: 10px 24px; background: rgba(245, 240, 251, 0.85); }
   .site-nav { flex-wrap: wrap; gap: 8px 22px; }
+  .page-content h1 { text-align: center; }
   .site-tabs { padding: 0; margin: 28px auto 22px; justify-content: center; max-width: none; }
   .site-tabs .tab-button:focus-visible { outline: 2px solid var(--accent-dark); outline-offset: 3px; }
   .site-panel[hidden] { display: none; }
   .site-panel { animation: panel-fade-in 0.3s ease; overflow: hidden; }
   @media (prefers-reduced-motion: reduce) { .site-panel { animation: none; } }
 
-  /* Light-orange band behind the site button, matching the Publishing Samples download bands */
+  /* Light-purple band behind the site button */
   .site-band {
     margin: 24px -32px -24px;
     padding: 26px 32px 30px;
-    background: #fff4e8;
-    border-top: 2px solid #f6d9c4;
+    background: #f3ecfb;
+    border-top: 2px solid #dccbf2;
     text-align: center;
   }
   .page-content .site-band a.sc-btn {
