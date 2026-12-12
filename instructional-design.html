@@ -27,10 +27,45 @@
     font-weight: 700;
     line-height: 1.3;
   }
+  .download-band.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 16px 18px;
+  }
+  .download-band.button-group .file-specs { flex: 0 0 100%; margin: 0 0 2px; }
+  .download-band.button-group .pdf-button {
+    margin: 0;
+    flex: 0 1 300px;
+    min-width: 240px;
+    padding: 15px 26px;
+    font-size: 1.05rem;
+    box-sizing: border-box;
+    box-shadow: 0 2px 6px rgba(40, 60, 100, 0.18);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+  }
+  .download-band.button-group .pdf-button:hover,
+  .download-band.button-group .pdf-button:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(40, 60, 100, 0.25);
+  }
+  .download-band.button-group .pdf-button.secondary {
+    background: #ffffff;
+    color: var(--accent);
+    border: 2px solid var(--accent);
+    padding: 13px 24px;
+  }
+  .download-band.button-group .pdf-button.secondary:hover,
+  .download-band.button-group .pdf-button.secondary:focus-visible {
+    background: var(--accent);
+    color: #ffffff;
+  }
   .pdf-button.is-pending { opacity: 0.55; cursor: default; }
   .pdf-button.is-pending:hover { background: var(--accent); }
   @media (max-width: 900px) {
     .download-band { margin: 24px -22px -26px; padding: 20px 22px 26px; }
+    .download-band.button-group .pdf-button { flex: 1 1 100%; max-width: 420px; }
   }
 </style>
 </head>
@@ -121,11 +156,11 @@
       <span class="skill-tag">AI Video</span>
       <span class="skill-tag">AI Voice Recordings</span>
     </div>
-    <div class="download-band">
+    <div class="download-band button-group">
       <p class="file-specs">Articulate Rise &middot; Interactive &middot; One page with knowledge check</p>
       <a class="pdf-button" href="rise/ai-plus-human/index.html" target="_blank" rel="noopener">Launch the Edited Version</a>
-      <a class="pdf-button" style="margin-left: 12px;" href="rise/ai-only/index.html" target="_blank" rel="noopener">View the Unedited AI Version</a>
-      <a class="pdf-button" style="margin-left: 12px;" href="rise/PPE-and-Contagious-Patient-Care-Nurse-Quick-Reference.docx" download>Download the Source Word Document</a>
+      <a class="pdf-button secondary" href="rise/ai-only/index.html" target="_blank" rel="noopener">View the Unedited AI Version</a>
+      <a class="pdf-button secondary" href="rise/PPE-and-Contagious-Patient-Care-Nurse-Quick-Reference.docx" download>Download the Source Word Document</a>
     </div>
   </div>
 
